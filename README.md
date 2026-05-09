@@ -1,16 +1,22 @@
-## Hi there 👋
+# Olá, eu sou Wilson 👋
 
-<!--
-**wilson385/wilson385** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Estudante de Análise e Desenvolvimento de Sistemas  
+🚀 Desenvolvedor Web e Mobile  
+🛡️ Interessado em Cibersegurança, IA e Tecnologia  
 
-Here are some ideas to get you started:
+## 🚀 Tecnologias e Ferramentas
+- HTML5
+- CSS3
+- JavaScript
+- TypeScript
+- React Native
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📚 Atualmente estudando
+- Desenvolvimento Web
+- Desenvolvimento Mobile
+- Inteligência Artificial
+- Cibersegurança
+
+## 📫 Contato
+📧 wilson.cristvao@gmail.com
+📞 (21) 96777-7766
