@@ -2,7 +2,7 @@
 
 💻 Estudante de Análise e Desenvolvimento de Sistemas  
 🚀 Desenvolvedor Web e Mobile  
-🛡️ Interessado em Cibersegurança, IA e Tecnologia  
+❤️ Apaixonado por tecnologia e desenvolvimento de software  
 
 ## 🚀 Tecnologias e Ferramentas
 - HTML5
@@ -14,9 +14,9 @@
 ## 📚 Atualmente estudando
 - Desenvolvimento Web
 - Desenvolvimento Mobile
-- Inteligência Artificial
-- Cibersegurança
+- React Native
+- TypeScript
 
 ## 📫 Contato
-📧 wilson.cristvao@gmail.com
-📞 (21) 96777-7766
+📧 wilson.cristvao@gmail.com  
+📱 +55 21 96777-7766
