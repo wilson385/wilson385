@@ -9,13 +9,10 @@
 - CSS3
 - JavaScript
 - TypeScript
-- React Native
 
 ## 📚 Atualmente estudando
 - Desenvolvimento Web
-- Desenvolvimento Mobile
-- React Native
-- TypeScript
+- React Native  
 
 ## 📫 Contato
 📧 wilson.cristvao@gmail.com  
