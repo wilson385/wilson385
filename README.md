@@ -30,8 +30,6 @@
 
 - Desenvolvimento Web
 - React Native
-- Mobile Development
-- TypeScript
 
 ---
 
