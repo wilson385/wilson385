@@ -31,12 +31,6 @@ Meu objetivo é continuar evoluindo como desenvolvedor e conquistar uma oportuni
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 </p>
 
-### 🗄️ Dados e Backend
-
-<p align="left">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-</p>
 
 ### 🔧 Ferramentas
 
@@ -67,7 +61,6 @@ SENAC — Concluído
 * Desenvolvimento Web — HTML, CSS e JavaScript
 * React Native e TypeScript
 * Git e GitHub
-* Fundamentos de Banco de Dados e SQL
 * Fundamentos de Python
 
 ---
@@ -78,8 +71,6 @@ SENAC — Concluído
 * 🌐 Desenvolvimento Web
 * ⚛️ React e React Native
 * 🗄️ Banco de Dados e SQL
-* 🤖 Inteligência Artificial e Machine Learning
-* 🔧 Boas práticas de desenvolvimento e Git
 
 ---
 
@@ -126,7 +117,7 @@ Meu espaço para apresentar projetos, experiências e conhecimentos adquiridos d
 
 ## 🎯 Objetivo profissional
 
-Estou em busca de uma oportunidade na área de tecnologia, especialmente em **Desenvolvimento Web, Mobile, Suporte de TI ou áreas relacionadas ao desenvolvimento de software**.
+Estou em busca de uma oportunidade na área de tecnologia, especialmente em **Desenvolvimento Web, **Python e Suporte de TI ou áreas relacionadas ao desenvolvimento de software**.
 
 Quero encontrar um ambiente onde possa colocar meus conhecimentos em prática, aprender com profissionais mais experientes e contribuir com a equipe.
 
