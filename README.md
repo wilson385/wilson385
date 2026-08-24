@@ -106,15 +106,6 @@ Meu espaço para apresentar projetos, experiências e conhecimentos adquiridos d
 
 ---
 
-## 📊 GitHub
-
-<p align="center">
-  <img src="github-readme-stats.vercel.app"
-  />
-
-</p>
-
----
 
 ## 🎯 Objetivo profissional
 
