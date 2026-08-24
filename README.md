@@ -71,7 +71,6 @@ SENAC — Concluído
 * 🐍 Python e lógica de programação
 * 🌐 Desenvolvimento Web
 * ⚛️ React e React Native
-* 🗄️ Banco de Dados e SQL
 
 ---
 
