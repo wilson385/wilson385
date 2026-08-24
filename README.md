@@ -2,6 +2,7 @@
 
 🎓 Estudante de **Análise e Desenvolvimento de Sistemas**
 💻 Desenvolvedor Web
+💻 Desenvolvedor Python
 🚀 Construindo projetos para transformar aprendizado em experiência prática
 
 Gosto de aprender colocando a mão no código. Atualmente, venho desenvolvendo projetos em **Web, Mobile e Python**, buscando evoluir tanto na parte técnica quanto na capacidade de transformar problemas reais em soluções simples.
